@@ -26,5 +26,33 @@
       "phy_neuro": null
     },
     "updatedAt": "2026-11-28"
+  },
+  {
+    "id": "STU_2023011669",
+    "name": "Olayemi Abdulhakeem",
+    "matric": "2023011669",
+    "password": "amhs01",
+    "scores": {
+      "ana_limbs": 52,
+      "ana_thorax": 38,
+      "ana_abdomen": 36.5,
+      "ana_pelvis": 45,
+      "ana_head_neck": null,
+      "ana_neuro": null,
+      "ana_gen_histo": 31,
+      "ana_sys_histo": 50.5,
+      "bch_first": 57.5,
+      "bch_second": 57.5,
+      "bch_third": 64.5,
+      "bch_fourth": null,
+      "bch_ospe": null,
+      "phy_gen_nm": 34,
+      "phy_blood_cvs": 21,
+      "phy_resp_renal": null,
+      "phy_git": 34,
+      "phy_endo_repro": null,
+      "phy_neuro": null
+    },
+    "updatedAt": "2026-11-28"
   }
 ]
