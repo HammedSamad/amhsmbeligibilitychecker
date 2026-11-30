@@ -1,1 +1,30 @@
-[]
+[
+  {
+    "id": "STU_2023011669",
+    "name": "Olayemi Abdulhakeem",
+    "matric": "2023011669",
+    "password": "amhs01",
+    "scores": {
+      "ana_limbs": 52,
+      "ana_thorax": 38.2,
+      "ana_abdomen": 36.4,
+      "ana_pelvis": 45,
+      "ana_head_neck": null,
+      "ana_neuro": null,
+      "ana_gen_histo": 31.2,
+      "ana_sys_histo": 50.7,
+      "bch_first": 57.5,
+      "bch_second": 57.5,
+      "bch_third": 64.5,
+      "bch_fourth": null,
+      "bch_ospe": null,
+      "phy_gen_nm": 33.8,
+      "phy_blood_cvs": 21.25,
+      "phy_resp_renal": null,
+      "phy_git": 33.75,
+      "phy_endo_repro": null,
+      "phy_neuro": null
+    },
+    "updatedAt": "2026-11-30"
+  }
+]
