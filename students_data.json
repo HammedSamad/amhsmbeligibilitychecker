@@ -28,6 +28,34 @@
     "updatedAt": "2026-11-28"
   },
   {
+    "id": "STU_2002",
+    "name": "Akin Akin",
+    "matric": "2002",
+    "password": "02",
+    "scores": {
+      "ana_limbs": 38.2,
+      "ana_thorax": 63.444,
+      "ana_abdomen": null,
+      "ana_pelvis": null,
+      "ana_head_neck": null,
+      "ana_neuro": null,
+      "ana_gen_histo": null,
+      "ana_sys_histo": null,
+      "bch_first": null,
+      "bch_second": null,
+      "bch_third": null,
+      "bch_fourth": null,
+      "bch_ospe": null,
+      "phy_gen_nm": null,
+      "phy_blood_cvs": null,
+      "phy_resp_renal": null,
+      "phy_git": null,
+      "phy_endo_repro": null,
+      "phy_neuro": null
+    },
+    "updatedAt": "2026-11-30"
+  },
+  {
     "id": "STU_2023011669",
     "name": "Olayemi Abdulhakeem",
     "matric": "2023011669",
