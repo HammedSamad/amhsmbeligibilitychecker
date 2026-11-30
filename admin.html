@@ -688,21 +688,20 @@
                 let statusLabel = 'PENDING SCORES';
                 let statusDetail = 'No incourse scores have been uploaded yet.';
 
-                if (totalWrittenCount > 0) {
-                    if (failingDepts.length === 0 && overallAvg >= PASS_MARK) {
+                                if (totalWrittenCount > 0) {
+                    if (overallAvg !== null && overallAvg >= PASS_MARK) {
                         overallStatus = 'eligible';
                         statusLabel = 'ELIGIBLE';
                         statusDetail = deptAverages.length === 3
-                            ? 'Meets the minimum 45% average across Anatomy, Medical Biochemistry, and Physiology.'
-                            : 'Currently meets the ≥ 45% threshold across ' + deptAverages.length + ' of 3 departments recorded so far.';
+                            ? 'Meets the minimum 45% overall average across Anatomy, Medical Biochemistry, and Physiology.'
+                            : 'Currently meets the ≥ 45% overall average across ' + deptAverages.length + ' of 3 departments recorded so far.';
                     } else {
                         overallStatus = 'not_eligible';
                         statusLabel = 'NOT ELIGIBLE';
-                        statusDetail = failingDepts.length > 0
-                            ? 'Below 45% minimum average in: ' + failingDepts.join(', ') + '.'
-                            : 'Overall pre-clinical average is below 45%.';
+                        statusDetail = 'Overall pre-clinical average (' + overallAvg + '%) is below the required 45% minimum.';
                     }
                 }
+
 
                 return {
                     deptResults: deptResults,
@@ -1354,7 +1353,8 @@
                         <button type="button" data-kpi-filter="not_eligible" class="kpi-filter-card text-left w-full bg-white rounded-2xl p-4 sm:p-5 border ${state.adminTab === 'roster' && state.filterStatus === 'not_eligible' ? 'border-rose-600 ring-2 ring-rose-500/25' : 'border-rose-200 hover:border-rose-400'} shadow-sm hover:shadow-md transition cursor-pointer">
                             <div class="flex items-center justify-between"><span class="text-xs font-bold uppercase tracking-wider text-rose-700">Not Eligible</span><span class="w-9 h-9 rounded-xl bg-rose-100 text-rose-700 flex items-center justify-center"><i class="fa-solid fa-circle-xmark"></i></span></div>
                             <div class="text-2xl sm:text-3xl font-extrabold text-rose-600 mt-2">${notEligibleCount}</div>
-                            <p class="text-[11px] text-rose-700/80 mt-1 flex items-center justify-between"><span>Below 45% in ≥1 dept</span><i class="fa-solid fa-arrow-right text-[10px]"></i></p>
+                            <p class="text-[11px] text-rose-700/80 mt-1 flex items-center justify-between"><span>Overall average below 45%</span>
+<i class="a-solid fa-arrow-right text-[10px]"></i></p>
                         </button>
                         <button type="button" data-kpi-filter="pending" class="kpi-filter-card text-left w-full bg-white rounded-2xl p-4 sm:p-5 border ${state.adminTab === 'roster' && state.filterStatus === 'pending' ? 'border-amber-500 ring-2 ring-amber-400/30' : 'border-slate-200 hover:border-amber-400'} shadow-sm hover:shadow-md transition cursor-pointer">
                             <div class="flex items-center justify-between"><span class="text-xs font-bold uppercase tracking-wider text-slate-500">Pending Scores</span><span class="w-9 h-9 rounded-xl bg-amber-50 text-amber-600 flex items-center justify-center"><i class="fa-solid fa-clock"></i></span></div>

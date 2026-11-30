@@ -356,21 +356,20 @@
                 let statusLabel = 'PENDING SCORES';
                 let statusDetail = 'No incourse scores have been uploaded yet.';
 
-                if (totalWrittenCount > 0) {
-                    if (failingDepts.length === 0 && overallAvg >= PASS_MARK) {
+                                if (totalWrittenCount > 0) {
+                    if (overallAvg !== null && overallAvg >= PASS_MARK) {
                         overallStatus = 'eligible';
                         statusLabel = 'ELIGIBLE';
                         statusDetail = deptAverages.length === 3
-                            ? 'Meets the minimum 45% average across Anatomy, Medical Biochemistry, and Physiology.'
-                            : 'Currently meets the ≥ 45% threshold across ' + deptAverages.length + ' of 3 departments recorded so far.';
+                            ? 'Meets the minimum 45% overall average across Anatomy, Medical Biochemistry, and Physiology.'
+                            : 'Currently meets the ≥ 45% overall average across ' + deptAverages.length + ' of 3 departments recorded so far.';
                     } else {
                         overallStatus = 'not_eligible';
                         statusLabel = 'NOT ELIGIBLE';
-                        statusDetail = failingDepts.length > 0
-                            ? 'Below 45% minimum average in: ' + failingDepts.join(', ') + '.'
-                            : 'Overall pre-clinical average is below 45%.';
+                        statusDetail = 'Overall pre-clinical average (' + overallAvg + '%) is below the required 45% minimum.';
                     }
                 }
+
 
                 return {
                     deptResults: deptResults,
