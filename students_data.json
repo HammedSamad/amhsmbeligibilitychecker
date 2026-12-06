@@ -2161,7 +2161,7 @@
     "matric": "2024013373",
     "password": "amhs52ca",
     "scores": {
-      "ana_limbs": null,
+      "ana_limbs": 75,
       "ana_thorax": 63.7,
       "ana_abdomen": 74.1,
       "ana_pelvis": 57.8,
