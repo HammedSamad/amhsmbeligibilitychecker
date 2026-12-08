@@ -1,5 +1,33 @@
 [
   {
+    "id": "STU_0001",
+    "name": "DEMO DEMO",
+    "matric": "0001",
+    "password": "amhs01",
+    "scores": {
+      "ana_limbs": 75,
+      "ana_thorax": 65,
+      "ana_abdomen": 60.5,
+      "ana_pelvis": 49.8,
+      "ana_head_neck": null,
+      "ana_neuro": null,
+      "ana_gen_histo": 57.33,
+      "ana_sys_histo": 62.4,
+      "bch_first": 72,
+      "bch_second": 70.8,
+      "bch_third": 84,
+      "bch_fourth": null,
+      "bch_ospe": null,
+      "phy_gen_nm": 50.8,
+      "phy_blood_cvs": 47.6,
+      "phy_resp_renal": null,
+      "phy_git": 56.5,
+      "phy_endo_repro": null,
+      "phy_neuro": null
+    },
+    "updatedAt": "2026-12-08"
+  },
+  {
     "id": "STU_2021000313",
     "name": "OLALERE OLALEKAN ABDULSELIM",
     "matric": "2021000313",
